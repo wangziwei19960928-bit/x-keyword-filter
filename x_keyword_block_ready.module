@@ -1,0 +1,8 @@
+#!name=X关键词屏蔽
+#!desc=屏蔽 X / Twitter 首页、搜索、列表里包含指定关键词的推文
+
+[Script]
+X关键词屏蔽 = type=http-response,pattern=^https:\/\/(api\.twitter\.com|api\.x\.com)\/.*(Timeline|timeline|Home|home|graphql|UserTweets|SearchTimeline|ListLatestTweetsTimeline).*,script-path=https://raw.githubusercontent.com/wangziwei19960928-bit/x-keyword-filter/main/x_keyword_filter.js,requires-body=true,max-size=1048576,timeout=10,enable=true
+
+[MITM]
+hostname = api.twitter.com, api.x.com
