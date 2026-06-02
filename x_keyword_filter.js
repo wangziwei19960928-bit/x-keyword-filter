@@ -6,7 +6,8 @@ const keywords = [
   "特朗普",
   "币安",
   "空投",
-  "抽奖"
+  "抽奖",
+  "Ai"
 ];
 
 function includesKeyword(text) {
